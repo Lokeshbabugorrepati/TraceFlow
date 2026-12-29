@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "model_name": "lightgbm",
+  "feature_names": [
+    "n_in",
+    "n_out",
+    "amt_in",
+    "amt_out",
+    "mean_in",
+    "mean_out",
+    "amt_cv",
+    "pass_through_ratio",
+    "rapid_forward_share",
+    "burst_share_1h",
+    "interarrival_cv",
+    "night_share",
+    "active_days",
+    "first_activity_lag_days",
+    "account_age_days",
+    "max_gap_days",
+    "near_limit_share",
+    "round_amount_share",
+    "share_upi",
+    "share_imps",
+    "share_neft",
+    "in_deg",
+    "out_deg",
+    "unique_sender_share",
+    "reciprocity",
+    "pagerank",
+    "clustering",
+    "two_hop_size",
+    "cycle3_count",
+    "nbr_in_mean_rapid",
+    "nbr_out_mean_rapid",
+    "nbr_in_mean_pt",
+    "nbr_out_mean_pt",
+    "nbr_in_mean_age",
+    "comm_size",
+    "comm_internal_flow_share",
+    "comm_mean_rapid",
+    "comm_frac_pass_through"
+  ],
+  "feature_config": {
+    "w_rapid": 3600.0,
+    "w_burst": 3600.0,
+    "near_limit": 0.85,
+    "comm_method": "louvain",
+    "comm_seed": 1,
+    "comm_hub_percentile": 99.0,
+    "pagerank_weight": "n_txn",
+    "missing_value": 0.0
+  },
+  "threshold": 0.24840690314326166,
+  "model_sha256": "d77b8659c2a15f4299ae54ad0f86b4daf08d9f4c5ac48fa3846c5b57ba7bb7c9",
+  "score_semantics": "uncalibrated model score in [0,1]; NOT a probability of fraud",
+  "meta": {
+    "trained_on": {
+      "split": "train",
+      "seed": 42,
+      "n": 2000,
+      "positives": 87
+    },
+    "tuning_on_validation": [
+      {
+        "num_leaves": 7,
+        "n_estimators": 150,
+        "val_pr_auc": 0.5585729957681452
+      },
+      {
+        "num_leaves": 15,
+        "n_estimators": 300,
+        "val_pr_auc": 0.5794720340047717
+      },
+      {
+        "num_leaves": 31,
+        "n_estimators": 300,
+        "val_pr_auc": 0.5672356341255889
+      }
+    ],
+    "chosen_params": "{\"num_leaves\": 15, \"n_estimators\": 300}",
+    "validation": {
+      "pr_auc": 0.5794720340047717,
+      "roc_auc": 0.8924526753474121,
+      "precision": 0.7058823529411765,
+      "recall": 0.47368421052631576,
+      "f1": 0.5669291338582677,
+      "fpr": 0.007796257796257797
+    },
+    "test_final_evaluation": {
+      "test_seen": {
+        "pr_auc": 0.7457603734144137,
+        "roc_auc": 0.9513308977035491,
+        "precision": 0.796875,
+        "recall": 0.6071428571428571,
+        "f1": 0.6891891891891891,
+        "fpr": 0.006784968684759917
+      },
+      "test_unseen": {
+        "pr_auc": 0.7609081219983765,
+        "roc_auc": 0.9215809002323528,
+        "precision": 0.8369565217391305,
+        "recall": 0.652542372881356,
+        "f1": 0.7333333333333335,
+        "fpr": 0.007970244420828906
+      }
+    },
+    "rails": {
+      "config_version": 1,
+      "retrieved_on": "2026-12-20",
+      "rails": {
+        "UPI_P2P": {
+          "per_txn_cap_inr": 100000,
+          "sources": [
+            {
+              "id": "src_upi_standard_secondary",
+              "verification": "secondary_corroborated"
+            },
+            {
+              "id": "src_air_upi_p2m_2025",
+              "verification": "govt_media_secondary"
+            }
+          ]
+        },
+        "UPI_P2M_STANDARD": {
+          "per_txn_cap_inr": 100000,
+          "sources": [
+            {
+              "id": "src_upi_standard_secondary",
+              "verification": "secondary_corroborated"
+            }
+          ]
+        },
+        "UPI_P2M_ENHANCED": {
+          "per_txn_cap_inr": 500000,
+          "sources": [
+            {
+              "id": "src_air_upi_p2m_2025",
+              "verification": "govt_media_secondary"
+            }
+          ]
+        },
+        "IMPS": {
+          "per_txn_cap_inr": 500000,
+          "sources": [
+            {
+              "id": "src_imps_secondary",
+              "verification": "secondary_corroborated"
+            }
+          ]
+        },
+        "NEFT": {
+          "per_txn_cap_inr": null,
+          "sources": [
+            {
+              "id": "src_neft_secondary",
+              "verification": "secondary_corroborated"
+            },
+            {
+              "id": "src_assumption",
+              "verification": "modelling_assumption"
+            }
+          ]
+        }
+      }
+    },
+    "synthetic": true
+  },
+  "saved_at": 1798275270.891526
+}

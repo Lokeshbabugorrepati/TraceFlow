@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#05070d">
+  <meta name="description" content="TraceFlow — Graph-based financial fraud investigation and explainable intelligence.">
+  <title>TraceFlow — Financial Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;450;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+  <div class="site-noise" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="TraceFlow home">
+      <span class="brand-mark"><i></i><i></i><i></i></span>
+      <span>TraceFlow</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#intelligence">Platform</a>
+      <a href="#investigation">Investigation</a>
+      <a href="#method">Method</a>
+    </nav>
+
+    <div class="topbar-right">
+      <span class="system-status"><i></i> Local workspace</span>
+      <a class="nav-cta" href="#investigation">Launch workspace <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-scene-wrap">
+        <div id="hero-scene" class="hero-scene" aria-hidden="true"></div>
+        <div class="hero-vignette" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-topline">
+        <span><i></i> Financial network investigation</span>
+        <span>Overview <b>01 / 04</b></span>
+      </div>
+
+      <div class="hero-copy">
+        <div class="hero-kicker"><span></span> Account-level investigation</div>
+        <h1>Follow the flow.<br><em>Find the pattern.</em></h1>
+        <p>
+          Enter an account ID to load its two-hop neighbourhood. Trace the counterparties and transfers, then compare the model explanation with the activity recorded in the graph.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#investigation">Open investigation <span>↗</span></a>
+          <a class="secondary-button" href="#intelligence">Explore the system <span>↓</span></a>
+        </div>
+      </div>
+
+      <div class="hero-annotations" aria-hidden="true">
+        <div class="annotation annotation-a">
+          <span class="annotation-line"></span>
+          <div><b>Account relationships</b><small>Counterparties linked to the selected account</small></div>
+        </div>
+        <div class="annotation annotation-b">
+          <span class="annotation-line"></span>
+          <div><b>Transfer pathways</b><small>Incoming and outgoing movement</small></div>
+        </div>
+        <div class="annotation annotation-c">
+          <span class="annotation-line"></span>
+          <div><b>Model evidence</b><small>Features returned with the assessment</small></div>
+        </div>
+      </div>
+
+      <div class="hero-bottomline">
+        <span class="hero-index">01 <i></i> Overview</span>
+        <span class="hero-disclaimer">Illustrative network · not live transaction data</span>
+        <a href="#intelligence">Explore the workflow <b>↓</b></a>
+      </div>
+    </section>
+
+    <section class="intelligence-section" id="intelligence">
+      <div class="section-topline">
+        <span>02 / Analysis workflow</span>
+        <span>From account activity to reviewable evidence</span>
+      </div>
+
+      <div class="intelligence-intro">
+        <div>
+          <div class="eyebrow">How the analysis works</div>
+          <h2>Map the accounts.<br><em>Follow the transfers.</em></h2>
+        </div>
+        <p>
+          Start with one account. The graph shows its visible counterparties and transfers; the model explanation stays separate, giving reviewers two distinct sources to examine.
+        </p>
+      </div>
+
+      <div class="intelligence-board">
+        <article class="intel-panel intel-network">
+          <div class="intel-panel-head">
+            <span>01 / Account network</span>
+            <span class="panel-status">Connected accounts</span>
+          </div>
+          <div class="intel-visual network-visual" aria-hidden="true">
+            <div class="network-visual-grid"></div>
+            <svg viewBox="0 0 620 260" preserveAspectRatio="xMidYMid meet">
+              <g class="network-links">
+                <path d="M70 142 L160 72 L255 112 L350 48 L465 100 L550 54"/>
+                <path d="M70 142 L155 208 L255 112 L345 210 L465 100 L545 194"/>
+                <path d="M160 72 L155 208 M255 112 L350 48 M255 112 L345 210 M350 48 L465 100 M345 210 L545 194"/>
+                <path d="M70 142 L255 112 L465 100 L545 194"/>
+                <path d="M160 72 L350 48 L545 194"/>
+              </g>
+              <g class="network-nodes">
+                <circle cx="70" cy="142" r="7"/><circle cx="160" cy="72" r="6"/>
+                <circle cx="155" cy="208" r="5"/><circle cx="255" cy="112" r="11"/>
+                <circle cx="350" cy="48" r="6"/><circle cx="345" cy="210" r="7"/>
+                <circle cx="465" cy="100" r="10"/><circle cx="550" cy="54" r="5"/>
+                <circle cx="545" cy="194" r="7"/>
+              </g>
+            </svg>
+            <div class="visual-caption">ACCOUNT Connected accounts <span>Transfer directions</span></div>
+          </div>
+          <div class="intel-panel-copy">
+            <h3>Move from the account to its counterparties.</h3>
+            <p>Load the visible neighbourhood, follow incoming and outgoing links, then select a connected account to make it the focus of the next review.</p>
+          </div>
+        </article>
+
+        <article class="intel-panel intel-risk">
+          <div class="intel-panel-head">
+            <span>02 / Model assessment</span>
+            <span class="panel-status">Risk signal</span>
+          </div>
+          <div class="intel-visual risk-visual" aria-hidden="true">
+            <div class="risk-radar">
+              <span class="radar-ring ring-a"></span>
+              <span class="radar-ring ring-b"></span>
+              <span class="radar-ring ring-c"></span>
+              <span class="radar-sweep"></span>
+              <i class="radar-point point-a"></i>
+              <i class="radar-point point-b"></i>
+              <i class="radar-point point-c"></i>
+              <i class="radar-point point-d"></i>
+              <b></b>
+            </div>
+            <div class="visual-caption">A score needs context <span>Prioritise review</span></div>
+          </div>
+          <div class="intel-panel-copy">
+            <h3>Use the score to prioritise a review.</h3>
+            <p>Check the returned model score alongside the account's visible activity. A high score is a reason to examine the case, not a finding of fraud.</p>
+          </div>
+        </article>
+
+        <article class="intel-panel intel-evidence">
+          <div class="intel-panel-head">
+            <span>03 / Model explanation</span>
+            <span class="panel-status">FEATURE Model evidence</span>
+          </div>
+          <div class="intel-visual evidence-visual" aria-hidden="true">
+            <div class="evidence-stack">
+              <div><i></i><span></span><b></b></div>
+              <div><i></i><span></span><b></b></div>
+              <div><i></i><span></span><b></b></div>
+              <div><i></i><span></span><b></b></div>
+            </div>
+            <div class="visual-caption">Model features and supporting signals <span>Inspect</span></div>
+          </div>
+          <div class="intel-panel-copy">
+            <h3>Check the explanation against the graph.</h3>
+            <p>Review the feature values returned for the selected account. They describe the model's assessment; the graph shows the transaction records available to the investigation.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="investigation-section" id="investigation">
+      <div class="section-topline">
+        <span>03 / Account investigation</span>
+        <span>Account graph and supporting evidence</span>
+      </div>
+
+      <div class="investigation-heading">
+        <div>
+          <div class="eyebrow">TraceFlow / CASE EXPLORER</div>
+          <h2>Investigate the <em>connections.</em></h2>
+          <p>Load the accounts and transfers within two hops of a starting account. Select any node to make it the focus of the next review; the returned model explanation appears alongside the graph.</p>
+        </div>
+        <div class="workspace-state"><i></i><span>Ready for an account</span></div>
+      </div>
+
+      <div class="command-shell">
+        <div class="command-topbar">
+          <div class="command-brand"><span class="command-symbol">TF</span><b>NETWORK INVESTIGATOR</b><span class="command-divider"></span><small>Account graph</small></div>
+          <div class="command-status"><i></i> API endpoint · localhost:8000</div>
+        </div>
+
+        <div class="command-controls">
+          <label class="search-field">
+            <span class="search-icon">⌕</span>
+            <input id="account" type="text" placeholder="Enter account ID to investigate..." autocomplete="off" spellcheck="false">
+          </label>
+          <button id="go" class="investigate-button">Run investigation <span>↗</span></button>
+        </div>
+
+        <div class="command-body">
+          <div class="graph-column">
+            <div class="graph-panel-heading">
+              <div><span class="panel-kicker">Transaction graph</span><h3>Account neighbourhood</h3></div>
+              <span class="graph-mode"><i></i> Transfer directions</span>
+            </div>
+            <div class="graph-actions" aria-label="Graph display controls">
+              <span id="graph-count" class="graph-count" aria-live="polite">No account selected</span>
+              <div class="graph-action-buttons">
+                <button id="graph-expand" class="graph-action-button" type="button" disabled>Show more</button>
+                <button id="graph-focus" class="graph-action-button" type="button" disabled>Focus view</button>
+                <button id="graph-full" class="graph-action-button" type="button" disabled>Full network</button>
+              </div>
+            </div>
+            <div class="graph-frame">
+              <div class="graph-frame-top"><span>Account network</span><span>Select a node to inspect</span></div>
+              <div id="graph" class="graph-canvas">
+                <div class="graph-empty">
+                  <div class="empty-symbol">◎</div>
+                  <p>No account in focus</p>
+                  <span>Enter an account ID to load its transaction neighbourhood.</span>
+                </div>
+              </div>
+              <div class="graph-frame-bottom">
+                <span>Model risk <i class="legend-dot low"></i> LOW <i class="legend-dot review"></i> Prioritise review <i class="legend-dot high"></i> HIGH</span>
+                <span>Source: investigation API</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="inspector-column">
+            <div class="inspector-heading">
+              <span class="panel-kicker">Account review</span>
+              <span class="inspector-indicator"><i></i> Model evidence</span>
+            </div>
+            <div id="evidence" class="evidence-panel" aria-live="polite">
+              <div class="evidence-placeholder">
+                <div class="placeholder-icon">▤</div>
+                <span class="panel-kicker">Account details</span>
+                <h3>Select an account</h3>
+                <p>Enter an account ID or select a node in the graph. The review panel will show the model assessment and the evidence returned for that account.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="command-footer">
+          <span>TraceFlow / GRAPH-BASED FRAUD ANALYSIS</span>
+          <span>Scores support review; they do not establish fraud</span>
+        </div>
+      </div>
+      <p class="investigation-note">Network summaries reflect the visible graph. A model score is not a probability or proof of criminal activity.</p>
+    </section>
+
+    <section class="method-section" id="method">
+      <div class="method-index">04 / Review standard</div>
+      <div class="method-content">
+        <div class="method-orbit" aria-hidden="true"><span></span><i></i><b></b></div>
+        <div>
+          <div class="eyebrow">FROM SIGNAL TO Prioritise review</div>
+          <h2>Trace the movement.<br><em>Test the explanation.</em></h2>
+          <p>Follow the account's visible links, inspect the transfers behind the pattern, then compare the model's explanation with the records available for review.</p>
+          <a class="primary-button" href="#investigation">Launch investigation <span>↗</span></a>
+        </div>
+      </div>
+      <div class="method-footer"><span>TraceFlow / FINANCIAL INTELLIGENCE</span><span>Evidence before conclusions</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home">
+      <span class="brand-mark"><i></i><i></i><i></i></span>
+      <span>TraceFlow</span>
+    </a>
+    <span>Graph-based financial investigation</span>
+    <span>TRANSACTIONS + Model evidence</span>
+  </footer>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
+

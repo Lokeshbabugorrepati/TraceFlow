@@ -1,0 +1,13 @@
+ring_id,scenario,n_mules,n_victims,n_fraud_txns,victim_deposit_total,start_ts,end_ts,structured,amount_profile,stealth,burst,dormant,forward_mode,depth,loops
+0,layering_chain,4,6,9,13532.14,1786294036.347114,1786370031.3113601,False,ordinary,True,True,True,batch,3,0
+1,circular_flow,10,8,18,10722.72,1788931488.9035962,1789099922.9781275,False,ordinary,False,False,False,per_credit,0,1
+2,circular_flow,10,6,34,455805.17,1789090269.5887876,1789192589.8576324,True,structured,False,True,False,batch,0,3
+3,layering_chain,7,7,13,7750.6,1784602740.1980586,1784617820.7897818,False,ordinary,False,True,False,per_credit,3,0
+4,layering_chain,5,5,9,304053.85,1785346673.073871,1785619865.3279016,True,structured,False,False,False,per_credit,4,0
+5,fan_out_distribution,9,6,18,16970.43,1787822461.2385032,1787890097.205993,False,ordinary,False,False,False,per_credit,0,0
+6,circular_flow,6,4,10,239860.13,1787481381.8598592,1787588124.2831,True,structured,True,True,False,batch,0,1
+7,circular_flow,8,4,12,692136.04,1786173104.0227711,1786473694.597927,False,large,False,False,False,per_credit,0,1
+8,fan_in_collection,4,6,13,428877.93,1784490842.3289855,1784594961.3300881,True,structured,True,False,False,per_credit,0,0
+9,fan_out_distribution,4,3,7,153446.32,1783257013.2086813,1783365702.0850534,True,structured,False,False,False,batch,0,0
+10,fan_out_distribution,6,4,12,281805.09,1787234548.862791,1787250954.9955766,True,structured,False,True,False,batch,0,0
+11,fan_out_distribution,5,5,11,9485.23,1786839178.5742486,1786954831.6032417,False,ordinary,False,False,False,batch,0,0

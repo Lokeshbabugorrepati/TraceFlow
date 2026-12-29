@@ -1,0 +1,45 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node and frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+
+# Demo data: include only the synthetic demo dataset
+data/*
+!data/.gitkeep
+!data/demo/
+!data/demo/**
+
+# Local backups and archives
+backup-*/
+*.before-*
+*.zip
+README.md.before-*
+score_test_request.json
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+frontend/*.backup
+frontend/redesign-backup/
+# Internal patch instructions
+PATCH-INSTRUCTIONS.txt

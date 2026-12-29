@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>GraphGuard render benchmark</title>
+<body style="font:14px system-ui"><p>Measures per-frame draw time (median of 30 pans) for SVG vs Canvas at several sizes, on THIS device.
+Serve with a bundler (e.g. <code>npx vite</code>) and open this page. Results print below and are also in <code>window.__bench</code>.</p><pre id="out">running…</pre><div id="host" style="position:absolute;left:-9999px"></div>
+<script type="module">
+import { runLayout } from "/src/graph/layout.ts"; import { svgDrawer, canvasDrawer } from "/src/graph/renderers.ts";
+const host = document.getElementById("host"), out = document.getElementById("out"); window.__bench = [];
+const rnd = (s => () => (s = (s * 1664525 + 1013904223) % 4294967296) / 4294967296)(3);
+for (const n of [200, 500, 1000, 2000, 5000]) {
+  const nodes = Array.from({ length: n }, (_, i) => ({ id: "n" + i, risk: rnd() })), edges = Array.from({ length: n * 2 }, () => ({ src: "n" + Math.floor(rnd() * n), dst: "n" + Math.floor(rnd() * n), n_txn: 1, amount: 100 + rnd() * 5000 }));
+  runLayout(nodes, edges, { width: 900, height: 600, ticks: 60 });
+  for (const [name, mk] of [["svg", svgDrawer], ["canvas", canvasDrawer]]) {
+    host.innerHTML = ""; const d = mk(host, 900, 600), v = { selected: null, pathNodes: new Set(), pathEdges: new Set(), community: null }, ts = [];
+    for (let i = 0; i < 30; i++) { const t0 = performance.now(); d.draw({ nodes, edges }, v, { x: i, y: i, k: 1 + i / 100 }, new Set()); if (name === "svg") host.getBoundingClientRect(); ts.push(performance.now() - t0); }
+    ts.sort((a, b) => a - b); const row = { renderer: name, nodes: n, edges: edges.length, median_draw_ms: +ts[15].toFixed(2) }; window.__bench.push(row);
+    out.textContent = window.__bench.map(r => JSON.stringify(r)).join("\n"); await new Promise(r => setTimeout(r, 0));
+  }
+}
+</script>

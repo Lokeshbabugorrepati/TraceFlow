@@ -1,0 +1,313 @@
+strategy,account_id,role,scenario,in_seed,in_cluster
+Current relay,AC01274,mule_cashout,circular_flow,False,False
+Current relay,AC00245,mule_relay,circular_flow,True,True
+Current relay,AC01449,mule_receiver,fan_out_distribution,False,False
+Current relay,AC00539,mule_relay,circular_flow,False,False
+Current relay,AC00308,mule_receiver,fan_out_distribution,False,False
+Current relay,AC01971,mule_receiver,fan_out_distribution,True,False
+Current relay,AC01080,mule_receiver,fan_out_distribution,False,False
+Current relay,AC00114,mule_relay,circular_flow,False,False
+Current relay,AC01167,mule_receiver,layering_chain,False,False
+Current relay,AC00790,mule_receiver,fan_in_collection,False,False
+Current relay,AC01161,mule_relay,circular_flow,True,True
+Current relay,AC01842,mule_receiver,layering_chain,False,False
+Current relay,AC01532,mule_relay,layering_chain,True,True
+Current relay,AC00763,mule_relay,circular_flow,True,True
+Current relay,AC01496,mule_relay,circular_flow,False,False
+Current relay,AC01540,mule_receiver,fan_out_distribution,False,False
+Current relay,AC01723,mule_relay,layering_chain,True,True
+Current relay,AC01813,mule_relay,layering_chain,False,False
+Current relay,AC01892,mule_relay,layering_chain,False,False
+Current relay,AC01151,mule_relay,layering_chain,True,False
+Current relay,AC01143,mule_relay,layering_chain,False,False
+Current relay,AC01612,mule_relay,circular_flow,True,True
+Current relay,AC01040,mule_receiver,fan_out_distribution,False,False
+Current relay,AC00051,mule_relay,layering_chain,False,False
+Current relay,AC01742,mule_relay,circular_flow,False,False
+Current relay,AC00921,mule_relay,circular_flow,True,True
+Current relay,AC01005,mule_receiver,fan_out_distribution,True,True
+Current relay,AC01777,mule_receiver,layering_chain,False,False
+Current relay,AC01028,mule_relay,circular_flow,True,True
+Current relay,AC01438,mule_receiver,fan_out_distribution,True,True
+Current relay,AC00916,mule_relay,circular_flow,True,True
+Current relay,AC00420,mule_relay,circular_flow,True,True
+Current relay,AC01327,mule_relay,circular_flow,True,True
+Current relay,AC01436,mule_cashout,fan_out_distribution,False,False
+Current relay,AC01899,mule_relay,circular_flow,True,False
+Current relay,AC00410,mule_cashout,fan_out_distribution,False,False
+Current relay,AC01070,mule_relay,circular_flow,True,True
+Current relay,AC01951,mule_relay,layering_chain,False,False
+Current relay,AC00758,mule_cashout,fan_out_distribution,False,False
+Current relay,AC00789,mule_receiver,fan_out_distribution,False,False
+Current relay,AC00575,mule_cashout,fan_in_collection,False,False
+Current relay,AC00691,mule_relay,circular_flow,True,True
+Current relay,AC01468,mule_receiver,fan_out_distribution,False,False
+Current relay,AC00724,mule_relay,circular_flow,False,False
+Current relay,AC00749,mule_relay,circular_flow,False,False
+Current relay,AC01867,mule_relay,circular_flow,False,False
+Current relay,AC01890,mule_cashout,circular_flow,False,False
+Current relay,AC00389,mule_cashout,fan_out_distribution,False,False
+Current relay,AC01440,mule_receiver,fan_in_collection,False,False
+Current relay,AC01132,mule_receiver,fan_out_distribution,False,False
+Current relay,AC01533,mule_relay,circular_flow,False,False
+Current relay,AC00048,mule_relay,circular_flow,True,True
+Current relay,AC00128,mule_cashout,layering_chain,False,False
+Current relay,AC00259,mule_relay,circular_flow,False,False
+Current relay,AC01451,mule_cashout,fan_out_distribution,False,False
+Current relay,AC01748,mule_receiver,fan_out_distribution,True,False
+Current relay,AC01187,mule_relay,layering_chain,False,False
+Current relay,AC01169,mule_receiver,fan_out_distribution,True,True
+Current relay,AC01506,mule_receiver,layering_chain,True,True
+Current relay,AC01523,mule_relay,circular_flow,True,True
+Current relay,AC00174,mule_cashout,layering_chain,False,False
+Current relay,AC00096,mule_relay,circular_flow,True,True
+Current relay,AC01113,mule_receiver,fan_out_distribution,False,False
+Current relay,AC00033,mule_relay,circular_flow,True,True
+Current relay,AC01565,mule_relay,circular_flow,True,True
+Current relay,AC00613,mule_receiver,fan_out_distribution,True,True
+Current relay,AC00353,mule_relay,circular_flow,False,False
+Current relay,AC01946,mule_cashout,layering_chain,False,False
+Current relay,AC01073,mule_receiver,fan_out_distribution,True,True
+Current relay,AC01085,mule_cashout,circular_flow,False,False
+Current relay,AC00011,mule_receiver,fan_out_distribution,False,False
+Current relay,AC01908,mule_cashout,circular_flow,False,False
+Current relay,AC01703,mule_relay,circular_flow,False,False
+Current relay,AC00634,mule_relay,circular_flow,True,True
+Current relay,AC00673,mule_relay,circular_flow,True,False
+Current relay,AC00509,mule_receiver,fan_out_distribution,True,True
+Current relay,AC00341,mule_relay,fan_in_collection,False,False
+Current relay,AC01772,mule_receiver,fan_out_distribution,True,True
+Receiver,AC01274,mule_cashout,circular_flow,False,True
+Receiver,AC00245,mule_relay,circular_flow,False,False
+Receiver,AC01449,mule_receiver,fan_out_distribution,False,False
+Receiver,AC00539,mule_relay,circular_flow,False,True
+Receiver,AC00308,mule_receiver,fan_out_distribution,False,False
+Receiver,AC01971,mule_receiver,fan_out_distribution,False,False
+Receiver,AC01080,mule_receiver,fan_out_distribution,False,False
+Receiver,AC00114,mule_relay,circular_flow,False,False
+Receiver,AC01167,mule_receiver,layering_chain,False,False
+Receiver,AC00790,mule_receiver,fan_in_collection,False,False
+Receiver,AC01161,mule_relay,circular_flow,False,True
+Receiver,AC01842,mule_receiver,layering_chain,False,True
+Receiver,AC01532,mule_relay,layering_chain,False,True
+Receiver,AC00763,mule_relay,circular_flow,False,True
+Receiver,AC01496,mule_relay,circular_flow,False,False
+Receiver,AC01540,mule_receiver,fan_out_distribution,False,True
+Receiver,AC01723,mule_relay,layering_chain,False,False
+Receiver,AC01813,mule_relay,layering_chain,False,True
+Receiver,AC01892,mule_relay,layering_chain,False,False
+Receiver,AC01151,mule_relay,layering_chain,False,True
+Receiver,AC01143,mule_relay,layering_chain,False,False
+Receiver,AC01612,mule_relay,circular_flow,False,False
+Receiver,AC01040,mule_receiver,fan_out_distribution,False,False
+Receiver,AC00051,mule_relay,layering_chain,False,False
+Receiver,AC01742,mule_relay,circular_flow,False,False
+Receiver,AC00921,mule_relay,circular_flow,False,False
+Receiver,AC01005,mule_receiver,fan_out_distribution,False,False
+Receiver,AC01777,mule_receiver,layering_chain,False,False
+Receiver,AC01028,mule_relay,circular_flow,False,False
+Receiver,AC01438,mule_receiver,fan_out_distribution,False,False
+Receiver,AC00916,mule_relay,circular_flow,False,True
+Receiver,AC00420,mule_relay,circular_flow,False,False
+Receiver,AC01327,mule_relay,circular_flow,False,False
+Receiver,AC01436,mule_cashout,fan_out_distribution,False,True
+Receiver,AC01899,mule_relay,circular_flow,False,False
+Receiver,AC00410,mule_cashout,fan_out_distribution,False,False
+Receiver,AC01070,mule_relay,circular_flow,False,True
+Receiver,AC01951,mule_relay,layering_chain,False,False
+Receiver,AC00758,mule_cashout,fan_out_distribution,False,False
+Receiver,AC00789,mule_receiver,fan_out_distribution,False,False
+Receiver,AC00575,mule_cashout,fan_in_collection,False,False
+Receiver,AC00691,mule_relay,circular_flow,False,False
+Receiver,AC01468,mule_receiver,fan_out_distribution,False,True
+Receiver,AC00724,mule_relay,circular_flow,False,False
+Receiver,AC00749,mule_relay,circular_flow,False,False
+Receiver,AC01867,mule_relay,circular_flow,False,False
+Receiver,AC01890,mule_cashout,circular_flow,False,True
+Receiver,AC00389,mule_cashout,fan_out_distribution,False,False
+Receiver,AC01440,mule_receiver,fan_in_collection,False,False
+Receiver,AC01132,mule_receiver,fan_out_distribution,False,False
+Receiver,AC01533,mule_relay,circular_flow,False,True
+Receiver,AC00048,mule_relay,circular_flow,False,False
+Receiver,AC00128,mule_cashout,layering_chain,False,False
+Receiver,AC00259,mule_relay,circular_flow,False,False
+Receiver,AC01451,mule_cashout,fan_out_distribution,False,False
+Receiver,AC01748,mule_receiver,fan_out_distribution,False,False
+Receiver,AC01187,mule_relay,layering_chain,False,False
+Receiver,AC01169,mule_receiver,fan_out_distribution,False,False
+Receiver,AC01506,mule_receiver,layering_chain,False,False
+Receiver,AC01523,mule_relay,circular_flow,False,False
+Receiver,AC00174,mule_cashout,layering_chain,False,False
+Receiver,AC00096,mule_relay,circular_flow,False,False
+Receiver,AC01113,mule_receiver,fan_out_distribution,False,False
+Receiver,AC00033,mule_relay,circular_flow,False,False
+Receiver,AC01565,mule_relay,circular_flow,False,True
+Receiver,AC00613,mule_receiver,fan_out_distribution,False,False
+Receiver,AC00353,mule_relay,circular_flow,False,False
+Receiver,AC01946,mule_cashout,layering_chain,False,False
+Receiver,AC01073,mule_receiver,fan_out_distribution,False,False
+Receiver,AC01085,mule_cashout,circular_flow,False,False
+Receiver,AC00011,mule_receiver,fan_out_distribution,False,False
+Receiver,AC01908,mule_cashout,circular_flow,False,False
+Receiver,AC01703,mule_relay,circular_flow,False,True
+Receiver,AC00634,mule_relay,circular_flow,False,False
+Receiver,AC00673,mule_relay,circular_flow,False,True
+Receiver,AC00509,mule_receiver,fan_out_distribution,False,False
+Receiver,AC00341,mule_relay,fan_in_collection,False,False
+Receiver,AC01772,mule_receiver,fan_out_distribution,False,False
+Cashout,AC01274,mule_cashout,circular_flow,False,True
+Cashout,AC00245,mule_relay,circular_flow,False,False
+Cashout,AC01449,mule_receiver,fan_out_distribution,False,False
+Cashout,AC00539,mule_relay,circular_flow,False,True
+Cashout,AC00308,mule_receiver,fan_out_distribution,False,False
+Cashout,AC01971,mule_receiver,fan_out_distribution,False,False
+Cashout,AC01080,mule_receiver,fan_out_distribution,False,False
+Cashout,AC00114,mule_relay,circular_flow,False,False
+Cashout,AC01167,mule_receiver,layering_chain,False,False
+Cashout,AC00790,mule_receiver,fan_in_collection,False,False
+Cashout,AC01161,mule_relay,circular_flow,False,True
+Cashout,AC01842,mule_receiver,layering_chain,False,True
+Cashout,AC01532,mule_relay,layering_chain,False,False
+Cashout,AC00763,mule_relay,circular_flow,False,True
+Cashout,AC01496,mule_relay,circular_flow,False,False
+Cashout,AC01540,mule_receiver,fan_out_distribution,False,False
+Cashout,AC01723,mule_relay,layering_chain,False,False
+Cashout,AC01813,mule_relay,layering_chain,False,True
+Cashout,AC01892,mule_relay,layering_chain,False,False
+Cashout,AC01151,mule_relay,layering_chain,False,True
+Cashout,AC01143,mule_relay,layering_chain,False,False
+Cashout,AC01612,mule_relay,circular_flow,False,False
+Cashout,AC01040,mule_receiver,fan_out_distribution,False,False
+Cashout,AC00051,mule_relay,layering_chain,False,False
+Cashout,AC01742,mule_relay,circular_flow,False,True
+Cashout,AC00921,mule_relay,circular_flow,False,False
+Cashout,AC01005,mule_receiver,fan_out_distribution,False,False
+Cashout,AC01777,mule_receiver,layering_chain,False,False
+Cashout,AC01028,mule_relay,circular_flow,False,False
+Cashout,AC01438,mule_receiver,fan_out_distribution,False,False
+Cashout,AC00916,mule_relay,circular_flow,False,True
+Cashout,AC00420,mule_relay,circular_flow,False,False
+Cashout,AC01327,mule_relay,circular_flow,False,False
+Cashout,AC01436,mule_cashout,fan_out_distribution,False,False
+Cashout,AC01899,mule_relay,circular_flow,False,False
+Cashout,AC00410,mule_cashout,fan_out_distribution,False,False
+Cashout,AC01070,mule_relay,circular_flow,False,True
+Cashout,AC01951,mule_relay,layering_chain,False,False
+Cashout,AC00758,mule_cashout,fan_out_distribution,False,False
+Cashout,AC00789,mule_receiver,fan_out_distribution,False,False
+Cashout,AC00575,mule_cashout,fan_in_collection,False,False
+Cashout,AC00691,mule_relay,circular_flow,False,False
+Cashout,AC01468,mule_receiver,fan_out_distribution,False,True
+Cashout,AC00724,mule_relay,circular_flow,False,False
+Cashout,AC00749,mule_relay,circular_flow,False,False
+Cashout,AC01867,mule_relay,circular_flow,False,False
+Cashout,AC01890,mule_cashout,circular_flow,False,False
+Cashout,AC00389,mule_cashout,fan_out_distribution,False,False
+Cashout,AC01440,mule_receiver,fan_in_collection,False,False
+Cashout,AC01132,mule_receiver,fan_out_distribution,False,False
+Cashout,AC01533,mule_relay,circular_flow,False,True
+Cashout,AC00048,mule_relay,circular_flow,False,False
+Cashout,AC00128,mule_cashout,layering_chain,False,False
+Cashout,AC00259,mule_relay,circular_flow,False,False
+Cashout,AC01451,mule_cashout,fan_out_distribution,False,False
+Cashout,AC01748,mule_receiver,fan_out_distribution,False,False
+Cashout,AC01187,mule_relay,layering_chain,False,False
+Cashout,AC01169,mule_receiver,fan_out_distribution,False,False
+Cashout,AC01506,mule_receiver,layering_chain,False,False
+Cashout,AC01523,mule_relay,circular_flow,False,False
+Cashout,AC00174,mule_cashout,layering_chain,False,False
+Cashout,AC00096,mule_relay,circular_flow,False,False
+Cashout,AC01113,mule_receiver,fan_out_distribution,False,False
+Cashout,AC00033,mule_relay,circular_flow,False,False
+Cashout,AC01565,mule_relay,circular_flow,False,False
+Cashout,AC00613,mule_receiver,fan_out_distribution,False,False
+Cashout,AC00353,mule_relay,circular_flow,False,False
+Cashout,AC01946,mule_cashout,layering_chain,False,False
+Cashout,AC01073,mule_receiver,fan_out_distribution,False,False
+Cashout,AC01085,mule_cashout,circular_flow,False,False
+Cashout,AC00011,mule_receiver,fan_out_distribution,False,False
+Cashout,AC01908,mule_cashout,circular_flow,False,False
+Cashout,AC01703,mule_relay,circular_flow,False,True
+Cashout,AC00634,mule_relay,circular_flow,False,False
+Cashout,AC00673,mule_relay,circular_flow,False,True
+Cashout,AC00509,mule_receiver,fan_out_distribution,False,False
+Cashout,AC00341,mule_relay,fan_in_collection,False,False
+Cashout,AC01772,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC01274,mule_cashout,circular_flow,False,False
+Combined multi-role,AC00245,mule_relay,circular_flow,True,True
+Combined multi-role,AC01449,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC00539,mule_relay,circular_flow,False,False
+Combined multi-role,AC00308,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC01971,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC01080,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC00114,mule_relay,circular_flow,False,False
+Combined multi-role,AC01167,mule_receiver,layering_chain,False,False
+Combined multi-role,AC00790,mule_receiver,fan_in_collection,False,False
+Combined multi-role,AC01161,mule_relay,circular_flow,False,True
+Combined multi-role,AC01842,mule_receiver,layering_chain,False,True
+Combined multi-role,AC01532,mule_relay,layering_chain,True,True
+Combined multi-role,AC00763,mule_relay,circular_flow,True,True
+Combined multi-role,AC01496,mule_relay,circular_flow,False,False
+Combined multi-role,AC01540,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC01723,mule_relay,layering_chain,False,False
+Combined multi-role,AC01813,mule_relay,layering_chain,False,True
+Combined multi-role,AC01892,mule_relay,layering_chain,False,False
+Combined multi-role,AC01151,mule_relay,layering_chain,False,True
+Combined multi-role,AC01143,mule_relay,layering_chain,False,False
+Combined multi-role,AC01612,mule_relay,circular_flow,False,True
+Combined multi-role,AC01040,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC00051,mule_relay,layering_chain,False,False
+Combined multi-role,AC01742,mule_relay,circular_flow,False,False
+Combined multi-role,AC00921,mule_relay,circular_flow,False,False
+Combined multi-role,AC01005,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC01777,mule_receiver,layering_chain,False,False
+Combined multi-role,AC01028,mule_relay,circular_flow,True,True
+Combined multi-role,AC01438,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC00916,mule_relay,circular_flow,True,True
+Combined multi-role,AC00420,mule_relay,circular_flow,True,True
+Combined multi-role,AC01327,mule_relay,circular_flow,True,True
+Combined multi-role,AC01436,mule_cashout,fan_out_distribution,False,False
+Combined multi-role,AC01899,mule_relay,circular_flow,False,False
+Combined multi-role,AC00410,mule_cashout,fan_out_distribution,False,False
+Combined multi-role,AC01070,mule_relay,circular_flow,True,True
+Combined multi-role,AC01951,mule_relay,layering_chain,False,False
+Combined multi-role,AC00758,mule_cashout,fan_out_distribution,False,False
+Combined multi-role,AC00789,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC00575,mule_cashout,fan_in_collection,False,False
+Combined multi-role,AC00691,mule_relay,circular_flow,False,False
+Combined multi-role,AC01468,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC00724,mule_relay,circular_flow,False,False
+Combined multi-role,AC00749,mule_relay,circular_flow,False,False
+Combined multi-role,AC01867,mule_relay,circular_flow,False,False
+Combined multi-role,AC01890,mule_cashout,circular_flow,False,False
+Combined multi-role,AC00389,mule_cashout,fan_out_distribution,False,False
+Combined multi-role,AC01440,mule_receiver,fan_in_collection,False,False
+Combined multi-role,AC01132,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC01533,mule_relay,circular_flow,False,True
+Combined multi-role,AC00048,mule_relay,circular_flow,False,False
+Combined multi-role,AC00128,mule_cashout,layering_chain,False,False
+Combined multi-role,AC00259,mule_relay,circular_flow,False,False
+Combined multi-role,AC01451,mule_cashout,fan_out_distribution,False,False
+Combined multi-role,AC01748,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC01187,mule_relay,layering_chain,False,False
+Combined multi-role,AC01169,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC01506,mule_receiver,layering_chain,False,False
+Combined multi-role,AC01523,mule_relay,circular_flow,True,True
+Combined multi-role,AC00174,mule_cashout,layering_chain,False,False
+Combined multi-role,AC00096,mule_relay,circular_flow,True,True
+Combined multi-role,AC01113,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC00033,mule_relay,circular_flow,True,True
+Combined multi-role,AC01565,mule_relay,circular_flow,False,False
+Combined multi-role,AC00613,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC00353,mule_relay,circular_flow,False,False
+Combined multi-role,AC01946,mule_cashout,layering_chain,False,False
+Combined multi-role,AC01073,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC01085,mule_cashout,circular_flow,False,False
+Combined multi-role,AC00011,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC01908,mule_cashout,circular_flow,False,False
+Combined multi-role,AC01703,mule_relay,circular_flow,False,True
+Combined multi-role,AC00634,mule_relay,circular_flow,False,False
+Combined multi-role,AC00673,mule_relay,circular_flow,False,True
+Combined multi-role,AC00509,mule_receiver,fan_out_distribution,False,False
+Combined multi-role,AC00341,mule_relay,fan_in_collection,False,False
+Combined multi-role,AC01772,mule_receiver,fan_out_distribution,False,False

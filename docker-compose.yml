@@ -1,0 +1,38 @@
+services:
+  neo4j:
+    image: neo4j:5-community
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:?set NEO4J_PASSWORD in .env}
+      NEO4J_server_memory_heap_max__size: 1G
+    ports: ["7474:7474", "7687:7687"]
+    volumes: [neo4j_data:/data]
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p $${NEO4J_AUTH#neo4j/} 'RETURN 1' || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+  init:                       # one-shot: schema + ingest (idempotent MERGE); exits non-zero if Neo4j is down
+    build: .
+    command: ["python", "scripts/init_neo4j.py", "--data", "data/demo"]
+    env_file: .env
+    environment: { NEO4J_URI: "bolt://neo4j:7687" }
+    volumes: ["./data:/app/data:ro"]
+    depends_on: { neo4j: { condition: service_healthy } }
+  api:
+    build: .
+    env_file: .env
+    environment:
+      NEO4J_URI: "bolt://neo4j:7687"
+      DATASET_DIR: /app/data/demo
+      MODEL_DIR: /app/models/default
+    volumes: ["./data:/app/data:ro", "./models:/app/models:ro"]
+    ports: ["8000:8000"]
+    depends_on: { init: { condition: service_completed_successfully } }
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://localhost:8000/health').status==200 else 1)"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+volumes:
+  neo4j_data:

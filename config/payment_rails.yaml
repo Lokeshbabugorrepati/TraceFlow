@@ -1,0 +1,98 @@
+# Payment-rail parameters used by the synthetic generator and validators.
+# NOTHING here is hardcoded in code: every limit carries source ids and a
+# verification status. Limits change over time -> re-verify before relying on them.
+version: 1
+retrieved_on: "2026-12-20"
+
+verification_levels:
+  regulator_excerpt_only: "Regulator (RBI) page located via search; only a search excerpt was read, full text not reviewed."
+  govt_media_secondary:   "Government broadcaster (All India Radio) reporting an NPCI circular; NPCI primary circular NOT retrieved."
+  secondary_corroborated: "Several bank/fintech/news pages agree; no regulator/NPCI primary document retrieved."
+  modelling_assumption:   "Chosen by the project team; not an official figure."
+
+sources:
+  - id: src_air_upi_p2m_2025
+    title: "UPI Raises Daily P2M Payment Limit To Rs 10 Lakh"
+    publisher: "All India Radio (newsonair.gov.in)"
+    url: "https://www.newsonair.gov.in/npci-raises-upi-person-to-merchant-transaction-limit-to-%E2%82%B95-lakh"
+    cites: "NPCI circular NPCI/UPI/2025-26/OC/185B dated 28 Aug 2025 (circular id taken from secondary pages)"
+    claim: "P2M per-txn up to 5 lakh / 10 lakh per day for specified verified-merchant categories from 15 Sep 2025; P2P unchanged at 1 lakh per day."
+    verification: govt_media_secondary
+  - id: src_upi_standard_secondary
+    title: "NPCI standard UPI limit 1 lakh per transaction (multiple bank/fintech explainers)"
+    publisher: "HDFC Bank, Razorpay, Cashfree, ClearTax pages"
+    url: "https://www.hdfc.bank.in/blogs/payzapp/is-there-any-upi-transaction-charges"
+    claim: "Standard UPI limit 1 lakh per transaction; banks/apps may impose lower limits."
+    verification: secondary_corroborated
+  - id: src_imps_secondary
+    title: "IMPS per-transaction limit 5 lakh (excluding SMS/IVR channels)"
+    publisher: "Cashfree, Bajaj Finserv, Razorpay pages"
+    url: "https://www.cashfree.com/blog/what-is-imps/"
+    claim: "NPCI IMPS per-transaction limit 5 lakh on channels other than SMS/IVR; banks may set lower limits."
+    verification: secondary_corroborated
+  - id: src_neft_secondary
+    title: "NEFT has no RBI-prescribed maximum; banks may set own limits"
+    publisher: "HDFC Bank, Free Press Journal, IndusInd pages"
+    url: "https://www.freepressjournal.in/focused-view/digital-savings-account-transfer-limits-imps-neft-rtgs-upi-limits-explained"
+    claim: "RBI imposes no maximum on NEFT; individual banks can set limits."
+    verification: secondary_corroborated
+  - id: src_rbi_ctr
+    title: "RBI circular on PMLA Rule 3 reporting (CTR)"
+    publisher: "Reserve Bank of India"
+    url: "https://rbi.org.in/scripts/BS_CircularIndexDisplay.aspx?Id=2786"
+    claim: "CTR covers CASH transactions above 10 lakh and integrally connected cash series in a month. Cash-only: not a UPI/IMPS/NEFT threshold."
+    verification: regulator_excerpt_only
+  - id: src_rbi_str
+    title: "RBI notification on STR filing"
+    publisher: "Reserve Bank of India"
+    url: "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=4188"
+    claim: "STRs are to be made on reasonable grounds irrespective of transaction amount or threshold."
+    verification: regulator_excerpt_only
+  - id: src_rbi_redflags
+    title: "RBI KYC/AML circular - alert indicators"
+    publisher: "Reserve Bank of India"
+    url: "https://website.rbi.org.in/documents/87730/39710850/85085.pdf"
+    claim: "Lists splitting of transactions to avoid a threshold as ONE unusual-activity indicator among several."
+    verification: regulator_excerpt_only
+  - id: src_assumption
+    title: "Project modelling assumption"
+    publisher: "GraphGuard team"
+    url: ""
+    claim: "Value chosen for simulation; see docs/DATA_GENERATION.md."
+    verification: modelling_assumption
+
+rails:
+  UPI_P2P:
+    per_txn_cap_inr: 100000
+    daily_cap_inr: 100000
+    source_ids: [src_upi_standard_secondary, src_air_upi_p2m_2025]
+  UPI_P2M_STANDARD:
+    per_txn_cap_inr: 100000
+    daily_cap_inr: null
+    source_ids: [src_upi_standard_secondary]
+  UPI_P2M_ENHANCED:           # verified merchants in specified categories only
+    per_txn_cap_inr: 500000
+    daily_cap_inr: 1000000
+    source_ids: [src_air_upi_p2m_2025]
+  IMPS:
+    per_txn_cap_inr: 500000
+    daily_cap_inr: null       # bank-set, not NPCI-set
+    source_ids: [src_imps_secondary]
+  NEFT:
+    per_txn_cap_inr: null     # no RBI cap
+    modelling_cap_inr: 5000000  # generator-only ceiling so amounts stay bounded
+    daily_cap_inr: null
+    source_ids: [src_neft_secondary, src_assumption]
+
+# Banks/apps may impose limits BELOW the network cap (stated in the sources above).
+# The distribution of such limits is not published -> modelling assumption.
+account_limit_profile:
+  multipliers: [0.25, 0.5, 1.0]
+  probabilities: [0.15, 0.25, 0.60]
+  source_ids: [src_assumption]
+
+# Regulatory context (NOT used as detection thresholds for digital rails).
+regulatory_context:
+  ctr_cash_threshold_inr: 1000000
+  ctr_applies_to: cash_only
+  source_ids: [src_rbi_ctr, src_rbi_str, src_rbi_redflags]

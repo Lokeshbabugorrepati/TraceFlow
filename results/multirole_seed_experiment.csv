@@ -1,0 +1,5 @@
+strategy,seeds,seed_mules,seed_precision_pct,seed_recall_pct,cluster_accounts,cluster_mules,cluster_precision_pct,cluster_recall_pct
+Current relay,65,32,49.23,41.03,33,27,81.82,34.62
+Receiver,65,0,0.0,0.0,813,18,2.21,23.08
+Cashout,65,0,0.0,0.0,771,14,1.82,17.95
+Combined multi-role,65,11,16.92,14.1,589,19,3.23,24.36
